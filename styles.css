@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #faf8f4;
+  color: #29251f;
+  font-family: "Noto Sans TC", Arial, sans-serif;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background-color: #fff;
+  border-bottom: 1px solid #eee8df;
+}
+
+.logo {
+  color: #4a3428;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+nav a {
+  color: #62594f;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #a45b35;
+}
+
+.products {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 76px 32px 88px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #a45b35;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.products h1 {
+  margin: 0;
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 500;
+}
+
+.section-intro {
+  margin: 16px 0 40px;
+  color: #766d63;
+  line-height: 1.8;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+  text-align: left;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #fff;
+  border: 1px solid #eee8df;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(61 43 29 / 6%);
+}
+
+.product-art {
+  display: flex;
+  min-height: 190px;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-art span {
+  color: rgb(255 255 255 / 82%);
+  font-family: Georgia, serif;
+  font-size: 3rem;
+}
+
+.product-art-ethiopia {
+  background: linear-gradient(135deg, #d6b98c, #8b7055);
+}
+
+.product-art-colombia {
+  background: linear-gradient(135deg, #b7a57f, #665f43);
+}
+
+.product-art-guatemala {
+  background: linear-gradient(135deg, #c58f66, #714934);
+}
+
+.product-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.origin {
+  margin: 0 0 8px;
+  color: #a45b35;
+  font-size: 0.82rem;
+}
+
+.product-info h2 {
+  margin: 0;
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: 1.4rem;
+}
+
+.tasting-notes {
+  margin: 12px 0 24px;
+  color: #766d63;
+  font-size: 0.9rem;
+}
+
+.product-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.price {
+  color: #4a3428;
+  font-weight: 700;
+}
+
+.price small {
+  color: #8a8177;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.product-footer button {
+  padding: 9px 13px;
+  color: #fff;
+  background-color: #684832;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.82rem;
+}
+
+.product-footer button:hover {
+  background-color: #8a5c3c;
+}
